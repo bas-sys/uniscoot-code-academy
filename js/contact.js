@@ -1,36 +1,24 @@
 const form = document.getElementById('contact-form');
 const msg = document.getElementById('form-message');
-const coursesBox = document.getElementById('selected-courses-box');
 const coursesPlaceholder = document.getElementById('selected-courses-placeholder');
 const nameInput = document.getElementById('name');
 const emailInput = document.getElementById('email');
 
 function loadSelectedCourses() {
   try {
-    const stored = localStorage.getItem('selectedCourses');
-    if (!stored) return [];
-
-    const courses = JSON.parse(stored);
-    if (!Array.isArray(courses) || !courses.every(course =>
-      course && typeof course.id === 'string' && typeof course.title === 'string'
-    )) {
-      throw new TypeError('Saved courses must be an array of courses with string IDs and titles.');
-    }
-    return courses;
-  } catch (error) {
-    console.error('Unable to load saved courses.', error);
+    const data = JSON.parse(localStorage.getItem('selectedCourses'));
+    return Array.isArray(data) ? data : [];
+  } catch {
     return [];
   }
 }
 
 const selected = loadSelectedCourses();
 
-if (coursesBox && coursesPlaceholder) {
-  if (selected.length > 0) {
-    coursesPlaceholder.textContent = 'Courses: ' + selected.map(course => course.title).join(', ');
-  } else {
-    coursesPlaceholder.textContent = 'No courses selected yet.';
-  }
+if (coursesPlaceholder) {
+  coursesPlaceholder.textContent = selected.length > 0
+    ? 'Courses: ' + selected.map(course => course.title).join(', ')
+    : 'No courses selected yet.';
 }
 
 function showMessage(text, type) {
