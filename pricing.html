@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uniscoot - Pricing</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.jpeg" alt="Uniscoot logo" width="50" height="50" class="d-inline-block align-text-top">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="courses.html">Courses</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="pricing.html">Pricing</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">Contact</a>
+                        </li>
+                    </ul>
+                   
+                    <button type="button" id="dark-mode-toggle" class="btn btn-outline-light ms-lg-3 mt-2 mt-lg-0" data-action="toggle-dark-mode" aria-pressed="false">Dark Mode</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+        <h1 class="text-center mb-3">Course Pricing</h1>
+        <p class="text-center mb-5">Choose a learning package that fits your goals and schedule.</p>
+
+        <section class="mb-5" aria-labelledby="packages-heading">
+            <h2 id="packages-heading" class="h3 mb-3">Our Packages</h2>
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped table-hover align-middle text-center">
+                    <caption class="caption-top">All prices are in US dollars. Every package includes learning materials.</caption>
+                    <thead class="table-success">
+                        <tr>
+                            <th>Package</th>
+                            <th>Course access</th>
+                            <th>Tutor support</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th>Starter</th>
+                            <td>1 course</td>
+                            <td>Self-paced</td>
+                            <td>$49</td>
+                        </tr>
+                        <tr>
+                            <th>Student</th>
+                            <td>2 courses</td>
+                            <td>2 sessions</td>
+                            <td>$89</td>
+                        </tr>
+                        <tr>
+                            <th>Academy</th>
+                            <td>All courses</td>
+                            <td>Weekly sessions</td>
+                            <td>$149</td>
+                        </tr>
+                        <tr>
+                            <th>Included with every package</th>
+                            <td colspan="3">Beginner-friendly lessons, practice exercises, and course materials</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-muted small">Packages are examples for this student project. Contact us for details.</p>
+        </section>
+
+       
+        <section id="course-preview" class="p-4 bg-light rounded" aria-labelledby="preview-heading" data-preview-section>
+    <h2 id="preview-heading" class="h3">Course Preview</h2>
+    <p>Watch a short sample video before choosing your course.</p>
+    
+    
+    <video controls width="100%" aria-label="Sample course video preview" data-preview-video>
+        <source src="videos/top.mp4" type="video/mp4">
+        Your browser does not support HTML video.
+    </video>
+</section>
+
+        <section class="text-center mt-5">
+            <h2 class="h4">Ready to get started?</h2>
+            <p>Contact us and we will help you find the right package.</p>
+            <a href="contact.html" class="btn btn-success">Contact Us</a>
+        </section>
+    </main>
+
+    <footer class="bg-success text-white text-center py-3">
+        <nav aria-label="Footer navigation" class="mb-2">
+            <a class="text-white mx-2" href="index.html">Home</a>
+            <a class="text-white mx-2" href="courses.html">Courses</a>
+            <a class="text-white mx-2 active" href="pricing.html" aria-current="page">Pricing</a>
+            <a class="text-white mx-2" href="contact.html">Contact</a>
+        </nav>
+        <small>&copy; 2026 Uniscoot Coding Academy. All rights reserved.</small>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+     <script src="js/theme.js"></script>
+  
+</body>
+</html>

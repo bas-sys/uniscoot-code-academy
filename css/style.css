@@ -1,0 +1,236 @@
+
+:root {
+    --main: #198754;
+    --main-soft: rgba(25, 135, 84, 0.12);
+    --bg: #ffffff;
+    --surface: #f8f9fa;
+    --card: #ffffff;
+    --text: #212529;
+    --muted: #6c757d;
+    --border: #dee2e6;
+    --error: #dc3545;
+    --ok: #198754;
+}
+
+
+body.dark-mode {
+    --main: #2ea043;
+    --main-soft: rgba(46, 160, 67, 0.16);
+    --bg: #12161c;
+    --surface: #1c222b;
+    --card: #1c222b;
+    --text: #f1f5f9;
+    --muted: #cbd5e1;
+    --border: #334155;
+    --error: #f87171;
+    --ok: #4ade80;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.6;
+    background-color: var(--bg);
+    color: var(--text);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+main {
+    flex: 1;
+}
+
+main > section {
+    margin-bottom: 1.5rem;
+}
+
+footer {
+    margin-top: auto;
+}
+
+
+body.dark-mode .card,
+body.dark-mode .bg-light,
+body.dark-mode .selected-courses-section,
+body.dark-mode .list-group-item,
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+    background-color: var(--card) !important;
+    color: var(--text) !important;
+    border-color: var(--border) !important;
+}
+
+body.dark-mode .form-control::placeholder {
+    color: var(--muted);
+}
+
+body.dark-mode .text-muted {
+    color: var(--muted) !important;
+}
+
+body.dark-mode .table {
+    color: var(--text);
+    border-color: var(--border);
+}
+
+body.dark-mode .table > :not(caption) > * > * {
+    background-color: var(--surface);
+    color: var(--text);
+    border-color: var(--border);
+}
+
+.course-search {
+    max-width: 36rem;
+    margin-inline: auto;
+}
+
+.card-img-top,
+.course-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.12);
+}
+
+.btn {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.15);
+}
+
+.navbar-nav .nav-link {
+    margin: 0 0.15rem;
+    border-radius: 0.375rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.course-card.is-selected,
+.package-option.is-selected {
+    border: 2px solid var(--main);
+    background-color: var(--main-soft);
+}
+
+body.dark-mode .course-card.is-selected {
+    border: 2px solid var(--main) !important;
+    background-color: var(--main-soft) !important;
+}
+
+.is-hidden,
+.is-filtered {
+    display: none !important;
+}
+
+.selected-courses-section {
+    border: 1px solid var(--border);
+}
+
+.selected-course-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+    border: 1px solid var(--border);
+    border-radius: 0.375rem;
+    padding: 0.75rem 1rem;
+    background-color: var(--card);
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.selected-course-item__title {
+    font-weight: 600;
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.selected-course-item.is-highlighted {
+    border: 2px solid var(--main);
+    background-color: var(--main-soft);
+}
+
+
+.package-option {
+    border: 1px solid var(--border);
+    border-radius: 0.375rem;
+    padding: 1rem;
+    background-color: var(--card);
+    color: var(--text);
+    text-align: center;
+    cursor: pointer;
+}
+
+.package-option:hover,
+.package-option[data-selected="true"] {
+    border-color: var(--main);
+    background-color: var(--main-soft);
+}
+
+tr[data-package-row].is-selected,
+tr[data-package-row][data-selected="true"] {
+    --bs-table-bg: var(--main-soft);
+    outline: 2px solid var(--main);
+}
+
+.package-option__name {
+    display: block;
+    font-weight: 700;
+}
+
+.package-option__price,
+.package-selection-preview {
+    display: block;
+    color: var(--main);
+    font-weight: 600;
+}
+
+.form-message {
+    border-radius: 0.375rem;
+    padding: 0.75rem 1rem;
+}
+
+.form-message.is-error {
+    border: 1px solid var(--error);
+    color: var(--error);
+}
+
+.form-message.is-success {
+    border: 1px solid var(--ok);
+    color: var(--ok);
+}
+
+.form-control.is-error,
+.form-select.is-error {
+    border-color: var(--error);
+}
+
+.field-error {
+    color: var(--error);
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+    font-weight: 500;
+}
+
+.courses-warning {
+    color: var(--error);
+    font-size: 0.9rem;
+    margin-top: 0.35rem;
+    font-weight: 500;
+}
